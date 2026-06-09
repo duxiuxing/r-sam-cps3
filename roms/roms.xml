@@ -63,6 +63,7 @@
             file_name="redearth.zip"
             en_title="Red Earth (Euro 961121)"
             zhcn_title="赤色大地 (欧版 961121)"
+            cores-work="FB Alpha 2012 CPS-3 | FinalBurn Neo"
         />
     </Game>
     <Game id="12251"
@@ -101,6 +102,14 @@
             file_name="sfiii2.zip"
             en_title="Street Fighter III 2nd Impact - Giant Attack (USA 970930)"
             zhcn_title="街头霸王3.2 巨型打击 (美版 970930)"
+            cores-work="FB Alpha 2012 CPS-3 | FinalBurn Neo"
+        />
+        <Rom crc32="F920122D" bytes="131634"
+            file_name="sfiii2n.zip"
+            parent_rom_file_name="sfiii2.zip" parent_rom_crc32="EF7FA548"
+            en_title="Street Fighter III 2nd Impact - Giant Attack (Asia 970930, NO CD)"
+            zhcn_title="街头霸王3.2 巨型打击 (亚版 970930, 免CD)"
+            cores-work="FB Alpha 2012 CPS-3 | FinalBurn Neo"
         />
     </Game>
     <Game id="39183"
