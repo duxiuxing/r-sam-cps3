@@ -68,66 +68,66 @@
     </Game>
     <Game id="12251"
         en_title="Street Fighter III - New Generation"
-        zhcn_title="J - 街头霸王3[.1] 新纪元"
+        zhcn_title="J - 街头霸王3 新纪元"
         hfsplay="https://db.hfsplay.fr/games/29548-street-fighter-iii-1st-new-generation"
         launchbox="https://gamesdb.launchbox-app.com/games/details/12251-street-fighter-iii-new-generation"
     >
         <Rom crc32="1F8CC35D" bytes="38868517"
             file_name="sfiii.zip"
             en_title="Street Fighter III - New Generation (USA 970204)"
-            zhcn_title="街头霸王3[.1] 新纪元(美版 970204)"
+            zhcn_title="街头霸王3 新纪元(美版 970204)"
             cores-work="FB Alpha 2012 CPS-3" cores-not-work="FinalBurn Neo"
         />
         <Rom crc32="809A9658" bytes="38868497"
             file_name="sfiii.zip"
             en_title="Street Fighter III - New Generation (Euro 970204)"
-            zhcn_title="街头霸王3[.1] 新纪元(欧版 970204)"
+            zhcn_title="街头霸王3 新纪元(欧版 970204)"
             cores-work="FinalBurn Neo" cores-not-work="FB Alpha 2012 CPS-3"
         />
         <Rom crc32="9C57FA04" bytes="132470"
             file_name="sfiiin.zip"
             parent_rom_file_name="sfiii.zip" parent_rom_crc32="809A9658"
             en_title="Street Fighter III - New Generation (Asia 970204, NO CD, bios set 1)"
-            zhcn_title="街头霸王3[.1] 新纪元(亚版 970204, 免CD, 第1套bios)"
+            zhcn_title="街头霸王3 新纪元(亚版 970204, 免CD, 第1套bios)"
             cores-work="FB Alpha 2012 CPS-3 | FinalBurn Neo"
         />
     </Game>
     <Game id="39182"
         en_title="Street Fighter III 2nd Impact - Giant Attack"
-        zhcn_title="J - 街头霸王3[.2] 二度冲击 - 巨型打击"
+        zhcn_title="J - 街头霸王3 二度冲击 - 巨型打击"
         hfsplay="https://db.hfsplay.fr/games/29546-street-fighter-iii-2nd-impact-giant-atta"
         launchbox="https://gamesdb.launchbox-app.com/games/details/39182-street-fighter-iii-2nd-impact-giant-attack"
     >
         <Rom crc32="EF7FA548" bytes="43777198"
             file_name="sfiii2.zip"
             en_title="Street Fighter III 2nd Impact - Giant Attack (USA 970930)"
-            zhcn_title="街头霸王3[.2] 二度冲击 - 巨型打击(美版 970930)"
+            zhcn_title="街头霸王3 二度冲击 - 巨型打击(美版 970930)"
             cores-work="FB Alpha 2012 CPS-3 | FinalBurn Neo"
         />
         <Rom crc32="F920122D" bytes="131634"
             file_name="sfiii2n.zip"
             parent_rom_file_name="sfiii2.zip" parent_rom_crc32="EF7FA548"
             en_title="Street Fighter III 2nd Impact - Giant Attack (Asia 970930, NO CD)"
-            zhcn_title="街头霸王3[.2] 二度冲击 - 巨型打击(亚版 970930, 免CD)"
+            zhcn_title="街头霸王3 二度冲击 - 巨型打击(亚版 970930, 免CD)"
             cores-work="FB Alpha 2012 CPS-3 | FinalBurn Neo"
         />
     </Game>
     <Game id="39183"
         en_title="Street Fighter III 3rd Strike - Fight for the Future"
-        zhcn_title="J - 街头霸王3[.3] 三度冲击 - 未来战斗"
+        zhcn_title="J - 街头霸王3 三度冲击 - 未来战斗"
         hfsplay="https://db.hfsplay.fr/games/29547-street-fighter-iii-3rd-strike-fight-for-"
         launchbox="https://gamesdb.launchbox-app.com/games/details/39183-street-fighter-iii-3rd-strike-fight-for-the-future"
     >
         <Rom crc32="36056B5E" bytes="70592155"
             file_name="sfiii3.zip"
             en_title="Street Fighter III 3rd Strike - Fight for the Future (Euro 990608)"
-            zhcn_title="街头霸王3[.3] 三度冲击 - 未来战斗(欧版 990608)"
+            zhcn_title="街头霸王3 三度冲击 - 未来战斗(欧版 990608)"
             cores-work="FB Alpha 2012 CPS-3|FinalBurn Neo"
         />
         <Rom crc32="CF8E6FA9" bytes="70592249"
             file_name="sfiii3ws.zip"
             en_title="Street Fighter III 3rd Strike - Fight for the Future (Widescreen 20220908)"
-            zhcn_title="街头霸王3[.3] 三度冲击 - 未来战斗(宽屏版 20220908)"
+            zhcn_title="街头霸王3 三度冲击 - 未来战斗(宽屏版 20220908)"
             cores-work="FinalBurn Neo"
         />
     </Game>
