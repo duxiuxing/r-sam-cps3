@@ -1,132 +1,147 @@
-<?xml version="1.0" encoding="UTF-8"?> 
-<datafile xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="wiitdb.xsd">
-	<WiiTDB version="201812061554" games="6"/>
-	<game name="JoJo's Venture">
-		<id>36950</id>
-	<locale lang="EN">
-	<title>JoJo's Venture</title>
-	<genre>Fighting</genre>
-	</locale>
-	<locale lang="ZHCN">
-		<title>J - JOJO的奇妙冒险1</title>
-		<genre>格斗</genre>
-		<synopsis>《JOJO 的 奇 妙 冒 险》是 日 本 漫 画 家 荒 木 飞 吕 彦 的 漫 画 作 品。1998 年，卡 普 空 推 出 同 名 格 斗 街 机 游 戏《JOJO 的 奇 妙 冒 险》。游 戏 改 编 自 原 作 漫 画 第 三 卷《星 尘 斗 士》，首 次 将 漫 画 中 的“替 身”概 念 引 入 格 斗 游 戏。玩 家 可 以 随 时 召 唤 或 解 散 替 身，切 换 本 体 与 替 身 的 战 斗 模 式，开 创 了 独 特 的 双 线 作 战 玩 法，超 必 杀 KO 对 手 时 还 会 以 漫 画 形 式 表 现 出 来。</synopsis>
-	</locale>
-		<developer>Capcom</developer>
-		<publisher>Capcom</publisher>
-		<date year="1998" month="12" day="08"/>
-		<input players="2">
-			<control type="wiimote" required="true"/>
-			<control type="nunchuk" required="false"/>
-			<control type="classiccontroller" required="false"/>
-			<control type="gamecube" required="false"/>
-		</input>
-	</game>
-	<game name="JoJo's Bizarre Adventure - Heritage for the Future">
-		<id>32138</id>
-	<locale lang="EN">
-	<title>JoJo's Bizarre Adventure - Heritage for the Future</title>
-	<genre>Fighting</genre>
-	</locale>
-	<locale lang="ZHCN">
-		<title>J - JOJO的奇妙冒险2 未来遗产</title>
-		<genre>格斗</genre>
-		<synopsis>卡 普 空 于 1999 年 推 出 的 格 斗 街 机 游 戏《JOJO 的 奇 妙 冒 险 未 来 遗 产》，是 前 作《JOJO 的 奇 妙 冒 险》的“威 力 加 强 版”。它 在 保 留 核 心 玩 法 的 基 础 上，增 加 了 挑 战 模 式 以 及 新 角 色，并 大 幅 调 整 了 角 色 平 衡 性。游 戏 画 面 更 加 精 细，动 作 流 畅 度 极 高，完 美 还 原 了 漫 画 中 各 个 角 色 经 典 的“JOJO 立”姿 势。</synopsis>
-	</locale>
-		<developer>Capcom</developer>
-		<publisher>Capcom</publisher>
-		<date year="1999" month="09" day="13"/>
-		<input players="2">
-			<control type="wiimote" required="true"/>
-			<control type="nunchuk" required="false"/>
-			<control type="classiccontroller" required="false"/>
-			<control type="gamecube" required="false"/>
-		</input>
-	</game>
-	<game name="Red Earth">
-		<id>7956</id>
-	<locale lang="EN">
-	<title>Red Earth</title>
-	<genre>Fighting</genre>
-	</locale>
-	<locale lang="ZHCN">
-		<title>C - 赤色大地</title>
-		<genre>格斗</genre>
-		<synopsis>《赤 色 大 地》是 卡 普 空 于 1996 年 推 出 的 格 斗 街 机 游 戏，也 是 CPS-3 基 板 的 首 发 作 品。它 最 大 的 特 色 是“格 斗 + RPG”的 混 血 玩 法：游 戏 没 有 杂 兵 战，玩 家 直 接 挑 战 八 个 巨 型 BOSS，通 过 战 斗 获 取 经 验 值 升 级，解 锁 新 技 能，甚 至 可 以 用 密 码 续 关 继 承 等 级。背 景 设 定 在 中 世 纪 魔 幻 世 界，四 位 主 角（半 狮 人、功 夫 少 女、忍 者、魔 女）对 抗 邪 恶 巫 师 瓦 尔 多 尔，画 面 华 丽 且 系 统 独 特，被 誉 为 格 斗 游 戏 中 的“异 色 杰 作”。</synopsis>
-	</locale>
-		<developer>Capcom</developer>
-		<publisher>Capcom</publisher>
-		<date year="1996" month="11" day="21"/>
-		<input players="2">
-			<control type="wiimote" required="true"/>
-			<control type="nunchuk" required="false"/>
-			<control type="classiccontroller" required="false"/>
-			<control type="gamecube" required="false"/>
-		</input>
-	</game>
-	<game name="Street Fighter III - New Generation">
-		<id>12251</id>
-	<locale lang="EN">
-	<title>Street Fighter III - New Generation</title>
-	<genre>Fighting</genre>
-	</locale>
-	<locale lang="ZHCN">
-		<title>J - 街头霸王3.1 新纪元</title>
-		<genre>格斗</genre>
-		<synopsis>本 作 是《街 头 霸 王3》系 列 的 首 部 作 品，于 1997 年 发 售。它 最 大 的 特 点 是 角 色 阵 容 的“大 换 血”，除 了 隆 和 肯 外，其 余 角 色 全 部 为 新 面 孔。游 戏 引 入 了 革 命 性 的“格 挡”系 统，允 许 玩 家 通 过 前 推 摇 杆 来 化 解 对 手 的 攻 击，这 一 机 制 彻 底 改 变 了 格 斗 游 戏 的 攻 防 节 奏。</synopsis>
-	</locale>
-		<developer>Capcom</developer>
-		<publisher>Capcom</publisher>
-		<date year="1997" month="02" day="04"/>
-		<rating type="NOTE" value="16">
-		</rating>
-		<input players="2">
-			<control type="wiimote" required="true"/>
-			<control type="nunchuk" required="false"/>
-			<control type="classiccontroller" required="false"/>
-			<control type="gamecube" required="false"/>
-		</input>
-	</game>
-	<game name="Street Fighter III 2nd Impact - Giant Attack">
-		<id>39182</id>
-	<locale lang="EN">
-	<title>Street Fighter III 2nd Impact - Giant Attack</title>
-	<genre>Fighting</genre>
-	</locale>
-	<locale lang="ZHCN">
-		<title>J - 街头霸王3.2 巨型打击</title>
-		<genre>格斗</genre>
-		<synopsis>本 作 在《新 纪 元》的 基 础 上 增 加 了 五 名 新 角 色，包 括 隐 藏 角 色 豪 鬼 和 大 巨 人 雨 果。同 时，游 戏 调 整 了 部 分 角 色 的 平 衡 性，并 增 加 了 新 的 超 必 杀 技 和“EX 必 杀 技”系 统，使 战 斗 更 具 深 度。</synopsis>
-	</locale>
-		<developer>Capcom</developer>
-		<publisher>Capcom</publisher>
-		<date year="1997" month="09" day="30"/>
-		<input players="2">
-			<control type="wiimote" required="true"/>
-			<control type="nunchuk" required="false"/>
-			<control type="classiccontroller" required="false"/>
-			<control type="gamecube" required="false"/>
-		</input>
-	</game>
-	<game name="Street Fighter III 3rd Strike - Fight for the Future">
-		<id>39183</id>
-	<locale lang="EN">
-	<title>Street Fighter III 3rd Strike - Fight for the Future</title>
-	<genre>Fighting</genre>
-	</locale>
-	<locale lang="ZHCN">
-		<title>J - 街头霸王3.3 未来战斗</title>
-		<genre>格斗</genre>
-		<synopsis>本 作 是《街 头 霸 王3》系 列 的 的 最 终 版，也 是 公 认 的 系 列 巅 峰。这 次 新 增 加 的 五 名 角 色 中 最 引 人 注 目 的 便 是 初 代 女 性 格 斗 家 春 丽 的 回 归。春 丽 能 力 有 了 大 幅 度 提 高，造 型 也 更 加 华 丽，是 游 戏 中 最 大 的 亮 点。游 戏 对 平 衡 性 进 行 了 终 极 优 化，并 引 入 了“红 色 招 架”等 高 级 技 巧，其 流 畅 的 手 感、华 丽 的 画 面 和 极 高 的 竞 技 性 使 其 成 为 格 斗 游 戏 史 上 的 一 座 丰 碑。</synopsis>
-	</locale>
-		<developer>Capcom</developer>
-		<publisher>Capcom</publisher>
-		<date year="1999" month="05" day="12"/>
-		<input players="2">
-			<control type="wiimote" required="true"/>
-			<control type="nunchuk" required="false"/>
-			<control type="classiccontroller" required="false"/>
-			<control type="gamecube" required="false"/>
-		</input>
-	</game>
+<?xml version="1.0" encoding="UTF-8"?>
+<datafile xmlns:xs="http://www.w3.org/2001/XMLSchema"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="wiitdb.xsd">
+  <WiiTDB version="201812061554" games="6" />
+    <game name="JoJo's Bizarre Adventure - Heritage for the Future">
+    <id>32138</id>
+    <locale lang="EN">
+      <title>JoJo's Bizarre Adventure - Heritage for the Future</title>
+      <genre>Fighting</genre>
+    </locale>
+    <locale lang="ZHCN">
+      <title>J - JOJO的奇妙冒险[2] 未来遗产</title>
+      <genre>格斗</genre>
+      <synopsis>卡 普 空 1999 年 推 出 的 《JOJO 的 奇 妙 冒 险 未 来 遗 产》，是 前 作 的 强 化 修 订 版，同 时 也 是 CPS-3 基 板 的 收 官 之 作。本 作 保 留 替 身 双 线 作 战 的 核 心 系 统，新 增 挑 战 模 式 和 多 名 可 操 作 角 色，并 且 对 全 角 色 平 衡 性 进 行 大 规 模 调 整。画 面 和 特 效 全 面 优 化，人 物 动 作 更 加 流 畅。胜 利 动 画 更 是 高 度 还 原 了 每 位 角 色 标 志 性 的 “JOJO 立”。</synopsis>
+    </locale>
+    <developer>Capcom</developer>
+    <publisher>Capcom</publisher>
+    <date year="1999" month="09" day="13" />
+    <input players="2">
+      <control type="wiimote" required="true" />
+      <control type="nunchuk" required="false" />
+      <control type="classiccontroller" required="false" />
+      <control type="gamecube" required="false" />
+    </input>
+  </game>
+  <game name="JoJo's Venture">
+    <id>36950</id>
+    <locale lang="EN">
+      <title>JoJo's Venture</title>
+      <genre>Fighting</genre>
+    </locale>
+    <locale lang="ZHCN">
+      <title>J - JOJO的奇妙冒险[1]</title>
+      <genre>格斗</genre>
+      <synopsis>1998 年，卡 普 空 将 荒 木 飞 吕 彦 的 经 典 漫 画 《JOJO 的 奇 妙 冒 险》 改 编 为 街 机 格 斗 游 戏。本 作 取 材 自 漫 画 第 三 部 《星 尘 斗 士》，开 创 性 地 把 原 作 的 “替 身” 设 定 转 化 为 格 斗 核 心 机 制。玩 家 可 随 时 召 唤、收 回 替 身，实 现 本 体 和 替 身 协 同 的 双 线 作 战； 使 用 超 必 杀 终 结 对 手 时，游 戏 画 面 会 以 漫 画 分 镜 形 式 呈 现 演 出。</synopsis>
+    </locale>
+    <developer>Capcom</developer>
+    <publisher>Capcom</publisher>
+    <date year="1998" month="12" day="08" />
+    <input players="2">
+      <control type="wiimote" required="true" />
+      <control type="nunchuk" required="false" />
+      <control type="classiccontroller" required="false" />
+      <control type="gamecube" required="false" />
+    </input>
+  </game>
+  <game name="Red Earth">
+    <id>7956</id>
+    <locale lang="EN">
+      <title>Red Earth</title>
+      <genre>Fighting</genre>
+    </locale>
+    <locale lang="ZHCN">
+      <title>C - 赤色大地</title>
+      <genre>格斗</genre>
+      <synopsis>《赤 色 大 地》 是 卡 普 空 1996 年 推 出 的 格 斗 街 机 游 戏，作 为 CPS-3 基 板 的 首 发 护 航 作，其 画 面 表 现 和 特 效 在 当 年 堪 称 惊 艳。
+
+本 作 大 胆 融 合 格 斗 对 战 和 RPG 成 长 机 制，玩 家 可 从 四 名 可 选 角 色 （半 狮 人、功 夫 少 女、忍 者、魔 女） 中 择 一 操 控，一 路 迎 战 体 型 庞 大 的 巨 型 BOSS。玩 家 可 以 通 过 战 斗 获 取 经 验 升 级，从 而 提 升 攻 防 属 性 并 解 锁 新 必 杀 技。游 戏 还 设 有 宝 箱 道 具 和 属 性 克 制 机 制，并 支 持 密 码 存 档 功 能。
+ 
+相 较 于 街 霸 这 类 以 硬 核 对 战 为 核 心 的 格 斗 游 戏，《赤 色 大 地》 更 偏 向 单 人 闯 关 与 角 色 养 成，定 位 独 树 一 帜。尽 管 当 年 在 街 机 厅 口 碑 不 俗，但 受 众 相 对 小 众。本 作 长 期 没 有 家 用 机 版 本，直 到 2022 年 才 借 由 《卡 普 空 格 斗 合 集》 首 次 正 式 移 植 到 家 用 平 台。</synopsis>
+    </locale>
+    <developer>Capcom</developer>
+    <publisher>Capcom</publisher>
+    <date year="1996" month="11" day="21" />
+    <input players="2">
+      <control type="wiimote" required="true" />
+      <control type="nunchuk" required="false" />
+      <control type="classiccontroller" required="false" />
+      <control type="gamecube" required="false" />
+    </input>
+  </game>
+  <game name="Street Fighter III - New Generation">
+    <id>12251</id>
+    <locale lang="EN">
+      <title>Street Fighter III - New Generation</title>
+      <genre>Fighting</genre>
+    </locale>
+    <locale lang="ZHCN">
+      <title>J - 街头霸王3[.1] 新纪元</title>
+      <genre>格斗</genre>
+      <synopsis>《街 头 霸 王 3 新 纪 元》 于 1997 年 初 登 陆 CPS-3 基 板，是 街 霸 3 系 列 的 开 局 之 作。本 作 的 可 选 角 色 阵 容 大 幅 换 新，仅 保 留 隆 和 肯 两 名 前 作 角 色，由 新 主 角 亚 历 克 斯 领 衔 全 新 阵 容，最 终 BOSS 则 设 定 为 吉 尔。
+
+本 作 首 创 了 “格 挡 系 统”：在 对 手 攻 击 命 中 的 瞬 间 输 入 对 应 方 向 （上 段 向 前、下 段 向 下），即 可 无 伤 化 解 攻 击、消 除 自 身 硬 直，进 而 迅 速 展 开 反 击。
+
+这 一 系 统 彻 底 改 写 了 传 统 格 斗 游 戏 的 攻 防 逻 辑。经 过 系 列 续 作 的 持 续 打 磨，该 机 制 最 终 成 就 了 电 竞 史 上 传 奇 的 EVO Moment # 37，即 那 个 梅 原 大 吾 操 控 肯，连 续 格 挡 春 丽 的 超 必 杀 凤 翼 扇，并 完 成 惊 天 逆 转 反 杀 的 名 场 面。</synopsis>
+    </locale>
+    <developer>Capcom</developer>
+    <publisher>Capcom</publisher>
+    <date year="1997" month="02" day="04" />
+    <rating type="NOTE" value="16">
+    </rating>
+    <input players="2">
+      <control type="wiimote" required="true" />
+      <control type="nunchuk" required="false" />
+      <control type="classiccontroller" required="false" />
+      <control type="gamecube" required="false" />
+    </input>
+  </game>
+  <game name="Street Fighter III 2nd Impact - Giant Attack">
+    <id>39182</id>
+    <locale lang="EN">
+      <title>Street Fighter III 2nd Impact - Giant Attack</title>
+      <genre>Fighting</genre>
+    </locale>
+    <locale lang="ZHCN">
+      <title>J - 街头霸王3[.2] 二度冲击—巨型打击</title>
+      <genre>格斗</genre>
+      <synopsis>1997 年 秋 季，在 街 霸 3 初 代 推 出 仅 八 个 月 后，卡 普 空 迅 速 发 布 了 系 列 第 二 作 《街 头 霸 王 3 二 度 冲 击 — 巨 型 打 击》。本 作 恢 复 了 奖 励 关 卡，进 一 步 优 化 了 格 挡 系 统，同 时 首 次 加 入 EX 必 杀 技 和 个 人 动 作，这 两 项 设 计 此 后 成 为 街 霸 系 列 的 标 志 性 要 素。
+
+作 为 承 前 启 后 的 过 渡 版 本，本 作 在 系 列 中 常 被 忽 视。复 杂 的 指 令 系 统 和 严 苛 的 操 作 精 度 要 求，劝 退 了 不 少 普 通 玩 家。相 较 于 后 来 封 神 的 第 三 作，本 作 可 选 角 色 偏 少，平 衡 性 也 存 在 明 显 缺 陷。
+
+对 硬 核 街 机 玩 家 来 说，本 作 仍 有 独 特 的 亮 点，例 如 雨 果 的 巨 人 压 制 和 豪 鬼 的 瞬 狱 杀。但 如 果 想 完 整 体 验 街 霸 3 体 系 的 真 正 魅 力，《街 头 霸 王 3 三 度 冲 击 — 未 来 战 斗》 才 是 最 佳 选 择。</synopsis>
+    </locale>
+    <developer>Capcom</developer>
+    <publisher>Capcom</publisher>
+    <date year="1997" month="09" day="30" />
+    <input players="2">
+      <control type="wiimote" required="true" />
+      <control type="nunchuk" required="false" />
+      <control type="classiccontroller" required="false" />
+      <control type="gamecube" required="false" />
+    </input>
+  </game>
+  <game name="Street Fighter III 3rd Strike - Fight for the Future">
+    <id>39183</id>
+    <locale lang="EN">
+      <title>Street Fighter III 3rd Strike - Fight for the Future</title>
+      <genre>Fighting</genre>
+    </locale>
+    <locale lang="ZHCN">
+      <title>J - 街头霸王3[.3] 三度冲击—未来战斗</title>
+      <genre>格斗</genre>
+      <synopsis>卡 普 空 于 1999 年 推 出 的 《街 头 霸 王 3 三 度 冲 击 — 未 来 战 斗》，是 街 霸 3 系 列 的 收 官 之 作。本 作 角 色 扩 充 至 19 人，集 格 挡、EX 必 杀、个 人 动 作 等 系 统 之 大 成，平 衡 性 经 过 深 度 打 磨。流 畅 的 手 感、精 美 的 像 素 画 面 和 极 高 的 竞 技 性，使 其 成 为 公 认 的 2D 格 斗 游 戏 巅 峰 之 作。
+
+这 是 一 款 上 限 极 高 的 作 品。它 不 像 《街 头 霸 王 2》 那 样 容 易 上 手，但 一 旦 精 通，其 博 弈 深 度 和 观 赏 性 是 无 与 伦 比 的。EVO Moment # 37 正 是 这 款 游 戏 最 具 代 表 性 的 高 光 注 脚。</synopsis>
+    </locale>
+    <developer>Capcom</developer>
+    <publisher>Capcom</publisher>
+    <date year="1999" month="05" day="12" />
+    <input players="2">
+      <control type="wiimote" required="true" />
+      <control type="nunchuk" required="false" />
+      <control type="classiccontroller" required="false" />
+      <control type="gamecube" required="false" />
+    </input>
+  </game>
 </datafile>
